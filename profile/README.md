@@ -109,8 +109,8 @@ We operate as a **distributed, multi-organization team** with:
 
 ### For Contributors
 
-1. **Explore the Documentation**: Visit [docs-site](./docs-site) for architecture overviews and technical specifications
-2. **Set Up Your Environment**: Follow platform-specific setup guides in [tutorials](./tutorials)
+1. **Explore the Documentation**: Visit [docs-site TBD] for architecture overviews and technical specifications
+2. **Set Up Your Environment**: Follow platform-specific setup guides in [tutorials TBD].
 3. **Find an Issue**: Check our project boards for "good first issue" tags
 4. **Read Contributing Guidelines**: Each repository has a `CONTRIBUTING.md` with specific guidelines
 5. **Join the Community**: Connect with us via our communication channels (see below)
@@ -268,8 +268,8 @@ Regulatory compliance documentation (Design History File, risk management) is ma
 ## 📞 Communication Channels
 
 ### Real-Time Communication
-- **Slack**: [Link TBD] - Daily discussions, quick questions
-- **Zoom/Teams/GoogleMeet**: Weekly sync meetings, design reviews
+- **Slack**: [RAMMP Slack](rammp-workspace.slack.com) - Daily discussions, quick questions
+- **Zoom/GoogleMeet**: Weekly sync meetings, design reviews
 
 ### Asynchronous Communication
 - **GitHub Discussions**: Technical design discussions, RFCs
@@ -315,24 +315,28 @@ See our [Code of Conduct](./CODE_OF_CONDUCT.md) for details.
 ## 🎓 Learning Resources
 
 ### For Embedded Engineers
-- [ATOS HAL Architecture](./specs/atos-hal-spec.md)
-- [ESP32 Quick Start](./tutorials/atos-esp32-quickstart.md)
-- [Motor Control with ATOS](./tutorials/motor-control-foc.md)
+- [ATOS HAL Architecture TBD]
+- [ESP32 Quick Start TBD]
+  - NOTE: see [esp-cpp/espp](https://github.com/esp-cpp/espp) for a C++ framework for ESP32 development created by the ATOS authors that can be used as a starting point for ATOS HAL development on ESP32.
+- [Motor Control with ATOS TBD]
+  - NOTE: see [esp-cpp/espp BLDC FOC Motor control documentation](https://esp-cpp.github.io/espp/bldc/bldc_motor.html) for an example of how to structure a HAL module for FOC motor control on ESP32, which can be used as a starting point for ATOS HAL development in this area. 
 
 ### For Robotics Engineers
-- [ATOS Middleware Overview](./specs/atos-core-spec.md)
-- [SLAM Integration Guide](./tutorials/slam-integration.md)
-- [Sensor Fusion Examples](./examples/sensor-fusion/)
+- [ATOS Middleware Overview TBD]
+- [SLAM Integration Guide TBD]
+- [Sensor Fusion Examples TBD]
 
 ### For App Developers
-- [ATOS Mobile SDK](./atos-mobile/README.md)
-- [Building iOS Apps](./tutorials/ios-app-development.md)
-- [Building Android Apps](./tutorials/android-app-development.md)
+- [ATOS Mobile SDK TBD]
+- [Building iOS Apps TBD]
+- [Building Android Apps TBD]
 
 ### For Simulation Engineers
-- [RAMMS Getting Started](./ramms-sim/docs/getting-started.md)
-- [Custom Physics Modules](./tutorials/custom-physics.md)
-- [Hardware-in-the-Loop Setup](./tutorials/hil-setup.md)
+- [RAMMS Getting Started TBD]
+  - NOTE: See Unreal Engine 5 documentation for getting started with Unreal Engine development
+- [Custom Physics Modules TBD]
+  - NOTE: see others' work on integrating physics simulation like MuJoCo, as well as the official Unreal Engine reference for integrating JSBSim for custom flight dynamics, for examples of how to structure custom physics modules in RAMMS.
+- [Hardware-in-the-Loop Setup TBD]
 
 ---
 
@@ -342,16 +346,16 @@ See our [Code of Conduct](./CODE_OF_CONDUCT.md) for details.
 **Yes!** ATOS is MIT licensed, which permits commercial use. You can build and sell products using ATOS without royalty fees.
 
 ### Does ATOS replace ROS2?
-**No.** ATOS is designed for portability and security across embedded to mobile platforms. It provides a ROS2 bridge for interoperability with the ROS ecosystem.
+**No.** ATOS is designed for portability and security across embedded to mobile platforms. It provides a ROS2 bridge for interoperability with the ROS ecosystem. ATOS is not a ROS2 implementation, but rather a complementary middleware for assistive technology.
 
 ### What simulation engine does RAMMS use?
-RAMMS is built on [Simulation Engine TBD - decision pending between UE5 or ISAAC].
+RAMMS is built on Unreal Engine 5 for high-fidelity physics and graphics supporting multiple platforms and use cases.
 
 ### How do I contribute if I'm not part of a partner organization?
 **All contributions are welcome!** Follow our contributing guidelines, start with "good first issue" tags, and engage in discussions.
 
 ### What's the reference platform for testing?
-A **next-generation powered wheelchair** with BLDC motors, advanced sensors, and advanced compute. See [Reference Platform Spec](./specs/reference-platform.md).
+A **next-generation powered wheelchair** with BLDC motors, advanced sensors, and advanced compute. See [Reference Platform Spec TBD] for details.
 
 ### How is regulatory compliance handled?
 Partner organizations involved in medical device deployment maintain controlled regulatory documentation. Open-source code includes traceability mechanisms for compliance.
@@ -359,7 +363,7 @@ Partner organizations involved in medical device deployment maintain controlled 
 ### What are the minimum hardware requirements?
 - **Embedded**: No special requirements; runs on ESP32 and similar MCUs
 - **Linux/Edge**: No special requirements; runs on Jetson, RPi, x86
-- **Simulation**: GPU with 6GB+ VRAM, 16GB+ system RAM
+- **Simulation**: GPU with 8GB+ VRAM, 16GB+ system RAM. 16GB+ VRAM recommended for complex scenes and use of 3D Gaussian Splat assets.
 
 ### How can my organization become a partner?
 Contact [email TBD] or join our community discussions to explore partnership opportunities.
@@ -384,7 +388,7 @@ Unless otherwise noted, all software in this organization is licensed under the 
 
 ## 📬 Contact
 
-- **Technical Questions**: [GitHub Discussions Link TBD]
+- **Technical Questions**: [GitHub Discussions](https://github.com/orgs/rammp-org/discussions)
 - **Security Issues**: [Security Contact Link TBD]
 - **General Inquiries**: [email TBD]
 - **Community Chat**: [Slack Link TBD]
