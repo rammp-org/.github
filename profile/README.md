@@ -64,6 +64,31 @@ RAMMP is led by the [Human Engineering Research Laboratories (HERL)](https://www
 
 **ATOS**, the Assistive Technology Operating System: one middleware for assistive technology, from microcontrollers to phones and wearables, real-time and secure, bridged to ROS 2. [More on the direction](https://rammp-org.github.io/about#where-the-software-is-headed).
 
+## 🏛️ Partners
+
+RAMMP is built by a consortium of universities and companies, led by the University of Pittsburgh's Human Engineering Research Laboratories. [Who does what](https://rammp-org.github.io/partners).
+
+<table>
+  <tr>
+    <td align="center" width="25%"><a href="https://www.pitt.edu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rammp-org.github.io/logos/partners/white/pitt.png"><img src="https://rammp-org.github.io/logos/partners/pitt.png" width="160" alt="University of Pittsburgh"></picture></a></td>
+    <td align="center" width="25%"><a href="https://www.herl.pitt.edu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rammp-org.github.io/logos/partners/white/herl.png"><img src="https://rammp-org.github.io/logos/partners/herl.png" width="160" alt="Human Engineering Research Laboratories (HERL)"></picture></a></td>
+    <td align="center" width="25%"><a href="https://atdev.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rammp-org.github.io/logos/partners/white/atdev.png"><img src="https://rammp-org.github.io/logos/partners/atdev.png" width="160" alt="ATDev"></picture></a></td>
+    <td align="center" width="25%"><a href="https://www.ri.cmu.edu/robotics-groups/robotic-caregiving-and-human-interaction-lab/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rammp-org.github.io/logos/partners/white/cmu.png"><img src="https://rammp-org.github.io/logos/partners/cmu.png" width="160" alt="Carnegie Mellon University"></picture></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="https://emprise.cs.cornell.edu/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rammp-org.github.io/logos/partners/white/cornell.png"><img src="https://rammp-org.github.io/logos/partners/cornell.png" width="160" alt="Cornell University"></picture></a></td>
+    <td align="center" width="25%"><a href="https://robot.neu.edu/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rammp-org.github.io/logos/partners/white/northeastern.png"><img src="https://rammp-org.github.io/logos/partners/northeastern.png" width="160" alt="Northeastern University"></picture></a></td>
+    <td align="center" width="25%"><a href="https://engineering.purdue.edu/DuerstockIAS"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rammp-org.github.io/logos/partners/white/purdue.png"><img src="https://rammp-org.github.io/logos/partners/purdue.png" width="160" alt="Purdue University"></picture></a></td>
+    <td align="center" width="25%"><a href="https://www.kinovarobotics.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rammp-org.github.io/logos/partners/white/kinova.png"><img src="https://rammp-org.github.io/logos/partners/kinova.png" width="160" alt="Kinova"></picture></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="https://luci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rammp-org.github.io/logos/partners/white/luci.png"><img src="https://rammp-org.github.io/logos/partners/luci.png" width="160" alt="LUCI"></picture></a></td>
+    <td align="center" width="25%"><a href="https://about.meta.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rammp-org.github.io/logos/partners/white/meta.png"><img src="https://rammp-org.github.io/logos/partners/meta.png" width="160" alt="Meta"></picture></a></td>
+    <td align="center" width="25%"><a href="https://www.nvidia.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rammp-org.github.io/logos/partners/white/nvidia.png"><img src="https://rammp-org.github.io/logos/partners/nvidia.png" width="160" alt="NVIDIA"></picture></a></td>
+    <td align="center" width="25%"><a href="https://aws.amazon.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rammp-org.github.io/logos/partners/white/aws.png"><img src="https://rammp-org.github.io/logos/partners/aws.png" width="160" alt="Amazon Web Services"></picture></a></td>
+  </tr>
+</table>
+
 ## 🤝 Get involved
 
 Everyone is welcome, from a partner organization or not. Read the [git workflow](https://rammp-org.github.io/git-workflow), find an issue in the repository you care about, and ask questions in [Discussions](https://github.com/orgs/rammp-org/discussions). Report a security issue privately through the repository's security advisories.
